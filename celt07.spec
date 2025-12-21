@@ -10,6 +10,11 @@ Source0:	http://downloads.us.xiph.org/releases/celt/celt-%{version}.tar.gz
 License:	BSD
 Group:		Sound
 Url:		https://www.celt-codec.org/
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	libogg-devel
 
 %description
